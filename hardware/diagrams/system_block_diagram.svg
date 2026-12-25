@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620" font-family="DejaVu Sans, Arial, sans-serif">
+<title>GHATGUARD Two-Vehicle System Block Diagram</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#37474f"/>
+  </marker>
+  <marker id="arr-rf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#d84315"/>
+  </marker>
+</defs>
+<rect width="1120" height="620" fill="#ffffff"/>
+<rect x="10" y="10" width="1100" height="600" rx="8" fill="none" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="560.0" y="42" text-anchor="middle" font-size="18" font-weight="bold" fill="#0d47a1">GHATGUARD — Two-Vehicle Blind Ghat-Curve V2V System Block Diagram</text>
+<text x="560.0" y="62" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#455a64">Cooperative Uncertainty-Aware Collision Warning using RP2040 Pico H &amp; SX1278 LoRa (433 MHz)</text>
+<rect x="30" y="90" width="350" height="475" rx="10" fill="#e3f2fd" fill-opacity="0.45" stroke="#1565c0" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="205" y="114" text-anchor="middle" font-size="12" font-weight="bold" fill="#0d47a1">VEHICLE A ON-BOARD NODE (ID = 1, TX Slot 0 ms)</text>
+<rect x="125" y="250" width="160" height="100" rx="6" fill="#ffffff" stroke="#1565c0" stroke-width="1.8"/>
+<rect x="125" y="250" width="160" height="26" rx="6" fill="#1565c0" stroke="#1565c0" stroke-width="1.5"/>
+<rect x="125" y="266" width="160" height="10" fill="#1565c0"/>
+<line x1="125" y1="276" x2="285" y2="276" stroke="#1565c0" stroke-width="1.2"/>
+<text x="205.0" y="267" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">Raspberry Pi Pico H</text>
+<text x="205.0" y="294" text-anchor="middle" font-size="10.5" fill="#263238">RP2040 Dual Cortex-M0+</text>
+<text x="205.0" y="308" text-anchor="middle" font-size="10.5" fill="#263238">133 MHz | 264 KB SRAM</text>
+<text x="205.0" y="322" text-anchor="middle" font-size="10.5" fill="#263238">3.3V Logic | 2 MB Flash</text>
+<text x="205.0" y="336" text-anchor="middle" font-size="10.5" fill="#263238">Collision + Protocol Engine</text>
+<rect x="48" y="136" width="135" height="76" rx="6" fill="#fff8e1" stroke="#f57f17" stroke-width="1.8"/>
+<rect x="48" y="136" width="135" height="26" rx="6" fill="#ffe082" stroke="#f57f17" stroke-width="1.5"/>
+<rect x="48" y="152" width="135" height="10" fill="#ffe082"/>
+<line x1="48" y1="162" x2="183" y2="162" stroke="#f57f17" stroke-width="1.2"/>
+<text x="115.5" y="153" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">NEO-6M GPS</text>
+<text x="115.5" y="180" text-anchor="middle" font-size="10.5" fill="#263238">UART1 (GP8/GP9)</text>
+<text x="115.5" y="194" text-anchor="middle" font-size="10.5" fill="#263238">9600 baud NMEA</text>
+<text x="115.5" y="208" text-anchor="middle" font-size="10.5" fill="#263238">Lat, Lon, Speed, HDOP</text>
+<rect x="228" y="136" width="135" height="76" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.8"/>
+<rect x="228" y="136" width="135" height="26" rx="6" fill="#e1bee7" stroke="#6a1b9a" stroke-width="1.5"/>
+<rect x="228" y="152" width="135" height="10" fill="#e1bee7"/>
+<line x1="228" y1="162" x2="363" y2="162" stroke="#6a1b9a" stroke-width="1.2"/>
+<text x="295.5" y="153" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">MPU6050 IMU</text>
+<text x="295.5" y="180" text-anchor="middle" font-size="10.5" fill="#263238">I2C0 (GP4/GP5)</text>
+<text x="295.5" y="194" text-anchor="middle" font-size="10.5" fill="#263238">Addr: 0x68</text>
+<text x="295.5" y="208" text-anchor="middle" font-size="10.5" fill="#263238">Accel &amp; Yaw Rate</text>
+<rect x="228" y="392" width="135" height="82" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.8"/>
+<rect x="228" y="392" width="135" height="26" rx="6" fill="#ffcdd2" stroke="#c62828" stroke-width="1.5"/>
+<rect x="228" y="408" width="135" height="10" fill="#ffcdd2"/>
+<line x1="228" y1="418" x2="363" y2="418" stroke="#c62828" stroke-width="1.2"/>
+<text x="295.5" y="409" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">RA-02 SX1278</text>
+<text x="295.5" y="436" text-anchor="middle" font-size="10.5" fill="#263238">SPI0 (GP16-19)</text>
+<text x="295.5" y="450" text-anchor="middle" font-size="10.5" fill="#263238">RST:GP20 DIO0:GP21</text>
+<text x="295.5" y="464" text-anchor="middle" font-size="10.5" fill="#263238">433 MHz + Ant</text>
+<text x="295.5" y="478" text-anchor="middle" font-size="10.5" fill="#263238">STRICT 3.3V ONLY</text>
+<rect x="48" y="392" width="135" height="82" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.8"/>
+<rect x="48" y="392" width="135" height="26" rx="6" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="48" y="408" width="135" height="10" fill="#c8e6c9"/>
+<line x1="48" y1="418" x2="183" y2="418" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="115.5" y="409" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Driver HMI</text>
+<text x="115.5" y="436" text-anchor="middle" font-size="10.5" fill="#263238">SSD1306 OLED (0x3C)</text>
+<text x="115.5" y="450" text-anchor="middle" font-size="10.5" fill="#263238">LEDs: G/Y/R (GP10-12)</text>
+<text x="115.5" y="464" text-anchor="middle" font-size="10.5" fill="#263238">NPN Buzzer (GP13)</text>
+<text x="115.5" y="478" text-anchor="middle" font-size="10.5" fill="#263238">Buttons (GP14-15)</text>
+<rect x="48" y="494" width="315" height="52" rx="6" fill="#eceff1" stroke="#455a64" stroke-width="1.8"/>
+<text x="205.5" y="514" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Power Subsystem (Node A)</text>
+<text x="205.5" y="531" text-anchor="middle" font-size="10.5" fill="#263238">3.7V Li-ion -&gt; TP4056 -&gt; SW -&gt; VSYS &amp; Ultra-LDO 3.3V (500mA+)</text>
+<polyline points="115,212 115,232 165,232 165,250" fill="none" stroke="#f57f17" stroke-width="1.8" marker-end="url(#arr)"/>
+<polyline points="295,212 295,232 245,232 245,250" fill="none" stroke="#6a1b9a" stroke-width="1.8" marker-end="url(#arr)"/>
+<polyline points="165,350 165,372 115,372 115,392" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#arr)"/>
+<polyline points="245,350 245,372 295,372 295,392" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="415" y="130" width="290" height="390" rx="10" fill="#fafafa" stroke="#b0bec5" stroke-width="1.5"/>
+<text x="560" y="156" text-anchor="middle" font-size="12" font-weight="bold" fill="#bf360c">BLIND GHAT-ROAD CURVE</text>
+<text x="560" y="173" text-anchor="middle" font-size="10" font-weight="normal" fill="#607d8b">(NLOS Hill / Rock Occlusion)</text>
+<path d="M 455 480 Q 560 220 665 480" fill="none" stroke="#546e7a" stroke-width="34" stroke-linecap="round"/>
+<path d="M 455 480 Q 560 220 665 480" fill="none" stroke="#ffd54f" stroke-width="2" stroke-dasharray="8,6"/>
+<circle cx="560" cy="350" r="30" fill="#ef5350" fill-opacity="0.30" stroke="#c62828" stroke-width="2" stroke-dasharray="4,3"/>
+<text x="560" y="347" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#b71c1c">CONFLICT</text>
+<text x="560" y="358" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#b71c1c">ZONE</text>
+<polygon points="505,465 560,395 615,465" fill="#8d6e63" stroke="#5d4037" stroke-width="1.5"/>
+<text x="560" y="452" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#ffffff">HILL / ROCK</text>
+<circle cx="485" cy="432" r="10" fill="#1565c0"/><text x="485" y="436" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">A</text>
+<circle cx="635" cy="432" r="10" fill="#2e7d32"/><text x="635" y="436" text-anchor="middle" font-size="9" fill="#fff" font-weight="bold">B</text>
+<polyline points="363,433 402,433 402,232 718,232 718,433 757,433" fill="none" stroke="#d84315" stroke-width="2.4" stroke-dasharray="8,5" marker-end="url(#arr-rf)"/>
+<rect x="440" y="206" width="240" height="48" rx="6" fill="#fff3e0" stroke="#d84315" stroke-width="1.6"/>
+<text x="560" y="224" text-anchor="middle" font-size="11" font-weight="bold" fill="#bf360c">433 MHz LoRa Peer-to-Peer Link</text>
+<text x="560" y="240" text-anchor="middle" font-size="9.5" font-weight="normal" fill="#4e342e">40 B pkt | CRC16 | SF7 | 125 kHz | ToA 82.2 ms</text>
+<text x="560" y="502" text-anchor="middle" font-size="10" font-weight="bold" fill="#37474f">No Cellular / No RSU Required</text>
+<rect x="740" y="90" width="350" height="475" rx="10" fill="#e8f5e9" fill-opacity="0.45" stroke="#2e7d32" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="915" y="114" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b5e20">VEHICLE B ON-BOARD NODE (ID = 2, TX Slot 250 ms)</text>
+<rect x="835" y="250" width="160" height="100" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"/>
+<rect x="835" y="250" width="160" height="26" rx="6" fill="#2e7d32" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="835" y="266" width="160" height="10" fill="#2e7d32"/>
+<line x1="835" y1="276" x2="995" y2="276" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="915.0" y="267" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">Raspberry Pi Pico H</text>
+<text x="915.0" y="294" text-anchor="middle" font-size="10.5" fill="#263238">RP2040 Dual Cortex-M0+</text>
+<text x="915.0" y="308" text-anchor="middle" font-size="10.5" fill="#263238">133 MHz | 264 KB SRAM</text>
+<text x="915.0" y="322" text-anchor="middle" font-size="10.5" fill="#263238">3.3V Logic | 2 MB Flash</text>
+<text x="915.0" y="336" text-anchor="middle" font-size="10.5" fill="#263238">Same Reusable Firmware</text>
+<rect x="758" y="136" width="135" height="76" rx="6" fill="#fff8e1" stroke="#f57f17" stroke-width="1.8"/>
+<rect x="758" y="136" width="135" height="26" rx="6" fill="#ffe082" stroke="#f57f17" stroke-width="1.5"/>
+<rect x="758" y="152" width="135" height="10" fill="#ffe082"/>
+<line x1="758" y1="162" x2="893" y2="162" stroke="#f57f17" stroke-width="1.2"/>
+<text x="825.5" y="153" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">NEO-6M GPS</text>
+<text x="825.5" y="180" text-anchor="middle" font-size="10.5" fill="#263238">UART1 (GP8/GP9)</text>
+<text x="825.5" y="194" text-anchor="middle" font-size="10.5" fill="#263238">9600 baud NMEA</text>
+<text x="825.5" y="208" text-anchor="middle" font-size="10.5" fill="#263238">Lat, Lon, Speed, HDOP</text>
+<rect x="938" y="136" width="135" height="76" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.8"/>
+<rect x="938" y="136" width="135" height="26" rx="6" fill="#e1bee7" stroke="#6a1b9a" stroke-width="1.5"/>
+<rect x="938" y="152" width="135" height="10" fill="#e1bee7"/>
+<line x1="938" y1="162" x2="1073" y2="162" stroke="#6a1b9a" stroke-width="1.2"/>
+<text x="1005.5" y="153" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">MPU6050 IMU</text>
+<text x="1005.5" y="180" text-anchor="middle" font-size="10.5" fill="#263238">I2C0 (GP4/GP5)</text>
+<text x="1005.5" y="194" text-anchor="middle" font-size="10.5" fill="#263238">Addr: 0x68</text>
+<text x="1005.5" y="208" text-anchor="middle" font-size="10.5" fill="#263238">Accel &amp; Yaw Rate</text>
+<rect x="758" y="392" width="135" height="82" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.8"/>
+<rect x="758" y="392" width="135" height="26" rx="6" fill="#ffcdd2" stroke="#c62828" stroke-width="1.5"/>
+<rect x="758" y="408" width="135" height="10" fill="#ffcdd2"/>
+<line x1="758" y1="418" x2="893" y2="418" stroke="#c62828" stroke-width="1.2"/>
+<text x="825.5" y="409" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">RA-02 SX1278</text>
+<text x="825.5" y="436" text-anchor="middle" font-size="10.5" fill="#263238">SPI0 (GP16-19)</text>
+<text x="825.5" y="450" text-anchor="middle" font-size="10.5" fill="#263238">RST:GP20 DIO0:GP21</text>
+<text x="825.5" y="464" text-anchor="middle" font-size="10.5" fill="#263238">433 MHz + Ant</text>
+<text x="825.5" y="478" text-anchor="middle" font-size="10.5" fill="#263238">STRICT 3.3V ONLY</text>
+<rect x="938" y="392" width="135" height="82" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.8"/>
+<rect x="938" y="392" width="135" height="26" rx="6" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="938" y="408" width="135" height="10" fill="#c8e6c9"/>
+<line x1="938" y1="418" x2="1073" y2="418" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="1005.5" y="409" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Driver HMI</text>
+<text x="1005.5" y="436" text-anchor="middle" font-size="10.5" fill="#263238">SSD1306 OLED (0x3C)</text>
+<text x="1005.5" y="450" text-anchor="middle" font-size="10.5" fill="#263238">LEDs: G/Y/R (GP10-12)</text>
+<text x="1005.5" y="464" text-anchor="middle" font-size="10.5" fill="#263238">NPN Buzzer (GP13)</text>
+<text x="1005.5" y="478" text-anchor="middle" font-size="10.5" fill="#263238">Buttons (GP14-15)</text>
+<rect x="758" y="494" width="315" height="52" rx="6" fill="#eceff1" stroke="#455a64" stroke-width="1.8"/>
+<text x="915.5" y="514" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Power Subsystem (Node B)</text>
+<text x="915.5" y="531" text-anchor="middle" font-size="10.5" fill="#263238">3.7V Li-ion -&gt; TP4056 -&gt; SW -&gt; VSYS &amp; Ultra-LDO 3.3V (500mA+)</text>
+<polyline points="825,212 825,232 875,232 875,250" fill="none" stroke="#f57f17" stroke-width="1.8" marker-end="url(#arr)"/>
+<polyline points="1005,212 1005,232 955,232 955,250" fill="none" stroke="#6a1b9a" stroke-width="1.8" marker-end="url(#arr)"/>
+<polyline points="875,350 875,372 825,372 825,392" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#arr)"/>
+<polyline points="955,350 955,372 1005,372 1005,392" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="24" y="600" text-anchor="start" font-size="9.5" font-weight="normal" fill="#607d8b">GHATGUARD — Ramco Institute of Technology, Dept. of ECE | Guide: Dr. V. Krishna Meera</text>
+<text x="1096" y="600" text-anchor="end" font-size="9.5" font-weight="normal" fill="#607d8b">Fig 1: Overall Block Diagram | hardware/diagrams/system_block_diagram.svg</text>
+</svg>

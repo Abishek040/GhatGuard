@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="740" viewBox="0 0 920 740" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Raspberry Pi Pico H (RP2040) Verified Pin Mapping</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#37474f"/>
+  </marker>
+  <marker id="arr-rf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#d84315"/>
+  </marker>
+</defs>
+<rect width="920" height="740" fill="#ffffff"/>
+<rect x="10" y="10" width="900" height="720" rx="8" fill="none" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="460.0" y="42" text-anchor="middle" font-size="17.5" font-weight="bold" fill="#0d47a1">Raspberry Pi Pico H (RP2040) — GHATGUARD 40-Pin Map</text>
+<text x="460.0" y="62" text-anchor="middle" font-size="11" font-weight="normal" fill="#455a64">Original RP2040 Pico H (NOT Pico 2 / RP2350) | All GPIOs strictly 3.3 V</text>
+<rect x="370" y="95" width="180" height="560" rx="10" fill="#1b5e20" stroke="#0d3b13" stroke-width="2.2"/>
+<rect x="425" y="91" width="70" height="24" rx="4" fill="#cfd8dc" stroke="#546e7a" stroke-width="1.5"/>
+<text x="460" y="107" text-anchor="middle" font-size="9" font-weight="bold" fill="#263238">USB</text>
+<rect x="422" y="280" width="76" height="76" rx="4" fill="#263238" stroke="#90a4ae" stroke-width="1.2"/>
+<text x="460" y="315" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">RP2040</text>
+<text x="460" y="331" text-anchor="middle" font-size="9" font-weight="normal" fill="#b0bec5">Arm M0+</text>
+<rect x="35" y="125" width="250" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="139" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare</text>
+<rect x="290" y="125" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="139" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 1 GP0</text>
+<polyline points="356,135 370,135" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="135" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="151" width="250" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="165" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare</text>
+<rect x="290" y="151" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="165" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 2 GP1</text>
+<polyline points="356,161 370,161" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="161" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="177" width="250" height="20" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="191" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Common GND</text>
+<rect x="290" y="177" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="191" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 3 GND</text>
+<polyline points="356,187 370,187" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="187" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="203" width="250" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="217" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare</text>
+<rect x="290" y="203" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="217" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 4 GP2</text>
+<polyline points="356,213 370,213" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="213" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="229" width="250" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="243" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare</text>
+<rect x="290" y="229" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="243" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 5 GP3</text>
+<polyline points="356,239 370,239" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="239" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="255" width="250" height="20" rx="4" fill="#e1bee7" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="269" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">I2C0 SDA (IMU+OLED)</text>
+<rect x="290" y="255" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="269" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 6 GP4</text>
+<polyline points="356,265 370,265" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="265" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="281" width="250" height="20" rx="4" fill="#e1bee7" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="295" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">I2C0 SCL (IMU+OLED)</text>
+<rect x="290" y="281" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="295" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 7 GP5</text>
+<polyline points="356,291 370,291" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="291" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="307" width="250" height="20" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="321" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Common GND</text>
+<rect x="290" y="307" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="321" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 8 GND</text>
+<polyline points="356,317 370,317" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="317" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="333" width="250" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="347" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare</text>
+<rect x="290" y="333" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="347" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff"> 9 GP6</text>
+<polyline points="356,343 370,343" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="343" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="359" width="250" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="373" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare</text>
+<rect x="290" y="359" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="373" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">10 GP7</text>
+<polyline points="356,369 370,369" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="369" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="385" width="250" height="20" rx="4" fill="#ffe082" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="399" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">UART1 TX -&gt; GPS RX</text>
+<rect x="290" y="385" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="399" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">11 GP8</text>
+<polyline points="356,395 370,395" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="395" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="411" width="250" height="20" rx="4" fill="#ffe082" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="425" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">UART1 RX &lt;- GPS TX</text>
+<rect x="290" y="411" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="425" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">12 GP9</text>
+<polyline points="356,421 370,421" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="421" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="437" width="250" height="20" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="451" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Common GND</text>
+<rect x="290" y="437" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="451" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">13 GND</text>
+<polyline points="356,447 370,447" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="447" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="463" width="250" height="20" rx="4" fill="#c8e6c9" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="477" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Green LED (SAFE)</text>
+<rect x="290" y="463" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="477" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">14 GP10</text>
+<polyline points="356,473 370,473" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="473" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="489" width="250" height="20" rx="4" fill="#fff59d" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="503" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Yellow LED (CAUTION)</text>
+<rect x="290" y="489" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="503" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">15 GP11</text>
+<polyline points="356,499 370,499" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="499" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="515" width="250" height="20" rx="4" fill="#ffcdd2" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="529" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Red LED (DANGER)</text>
+<rect x="290" y="515" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="529" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">16 GP12</text>
+<polyline points="356,525 370,525" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="525" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="541" width="250" height="20" rx="4" fill="#d7ccc8" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="555" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Buzzer (NPN Driver)</text>
+<rect x="290" y="541" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="555" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">17 GP13</text>
+<polyline points="356,551 370,551" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="551" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="567" width="250" height="20" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="581" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Common GND</text>
+<rect x="290" y="567" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="581" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">18 GND</text>
+<polyline points="356,577 370,577" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="577" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="593" width="250" height="20" rx="4" fill="#b3e5fc" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="607" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">BTN_MODE (HW/SIM)</text>
+<rect x="290" y="593" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="607" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">19 GP14</text>
+<polyline points="356,603 370,603" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="603" r="3.5" fill="#ffd54f"/>
+<rect x="35" y="619" width="250" height="20" rx="4" fill="#b3e5fc" stroke="#78909c" stroke-width="1"/>
+<text x="45" y="633" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">BTN_ACTION (Mute)</text>
+<rect x="290" y="619" width="66" height="20" rx="3" fill="#263238"/>
+<text x="323" y="633" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">20 GP15</text>
+<polyline points="356,629 370,629" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<circle cx="380" cy="629" r="3.5" fill="#ffd54f"/>
+<circle cx="540" cy="135" r="3.5" fill="#ffd54f"/>
+<polyline points="550,135 564,135" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="125" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="139" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">VBUS 40</text>
+<rect x="646" y="125" width="240" height="20" rx="4" fill="#ffebee" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="139" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">USB 5V (DO NOT USE RF)</text>
+<circle cx="540" cy="161" r="3.5" fill="#ffd54f"/>
+<polyline points="550,161 564,161" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="151" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="165" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">VSYS 39</text>
+<rect x="646" y="151" width="240" height="20" rx="4" fill="#ffe0b2" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="165" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">VBAT_SW via Schottky</text>
+<circle cx="540" cy="187" r="3.5" fill="#ffd54f"/>
+<polyline points="550,187 564,187" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="177" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="191" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GND 38</text>
+<rect x="646" y="177" width="240" height="20" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="191" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Common GND</text>
+<circle cx="540" cy="213" r="3.5" fill="#ffd54f"/>
+<polyline points="550,213 564,213" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="203" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="217" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">3V3_EN 37</text>
+<rect x="646" y="203" width="240" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="217" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare (leave floating)</text>
+<circle cx="540" cy="239" r="3.5" fill="#ffd54f"/>
+<polyline points="550,239 564,239" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="229" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="243" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">3V3(OUT) 36</text>
+<rect x="646" y="229" width="240" height="20" rx="4" fill="#ffebee" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="243" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">DO NOT tie to ext 3.3V</text>
+<circle cx="540" cy="265" r="3.5" fill="#ffd54f"/>
+<polyline points="550,265 564,265" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="255" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="269" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">ADC_VREF 35</text>
+<rect x="646" y="255" width="240" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="269" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare</text>
+<circle cx="540" cy="291" r="3.5" fill="#ffd54f"/>
+<polyline points="550,291 564,291" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="281" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="295" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP28 34</text>
+<rect x="646" y="281" width="240" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="295" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare (ADC2)</text>
+<circle cx="540" cy="317" r="3.5" fill="#ffd54f"/>
+<polyline points="550,317 564,317" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="307" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="321" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">AGND 33</text>
+<rect x="646" y="307" width="240" height="20" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="321" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">GND</text>
+<circle cx="540" cy="343" r="3.5" fill="#ffd54f"/>
+<polyline points="550,343 564,343" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="333" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="347" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP27 32</text>
+<rect x="646" y="333" width="240" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="347" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare (ADC1)</text>
+<circle cx="540" cy="369" r="3.5" fill="#ffd54f"/>
+<polyline points="550,369 564,369" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="359" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="373" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP26 31</text>
+<rect x="646" y="359" width="240" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="373" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare (ADC0)</text>
+<circle cx="540" cy="395" r="3.5" fill="#ffd54f"/>
+<polyline points="550,395 564,395" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="385" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="399" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">RUN 30</text>
+<rect x="646" y="385" width="240" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="399" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">External Reset (opt)</text>
+<circle cx="540" cy="421" r="3.5" fill="#ffd54f"/>
+<polyline points="550,421 564,421" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="411" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="425" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP22 29</text>
+<rect x="646" y="411" width="240" height="20" rx="4" fill="#eceff1" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="425" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Spare</text>
+<circle cx="540" cy="447" r="3.5" fill="#ffd54f"/>
+<polyline points="550,447 564,447" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="437" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="451" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GND 28</text>
+<rect x="646" y="437" width="240" height="20" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="451" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Common GND</text>
+<circle cx="540" cy="473" r="3.5" fill="#ffd54f"/>
+<polyline points="550,473 564,473" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="463" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="477" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP21 27</text>
+<rect x="646" y="463" width="240" height="20" rx="4" fill="#ffcdd2" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="477" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">LoRa DIO0 (IRQ/Done)</text>
+<circle cx="540" cy="499" r="3.5" fill="#ffd54f"/>
+<polyline points="550,499 564,499" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="489" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="503" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP20 26</text>
+<rect x="646" y="489" width="240" height="20" rx="4" fill="#ffcdd2" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="503" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">LoRa RESET (active LO)</text>
+<circle cx="540" cy="525" r="3.5" fill="#ffd54f"/>
+<polyline points="550,525 564,525" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="515" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="529" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP19 25</text>
+<rect x="646" y="515" width="240" height="20" rx="4" fill="#ffcdd2" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="529" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">SPI0 MOSI -&gt; RA-02</text>
+<circle cx="540" cy="551" r="3.5" fill="#ffd54f"/>
+<polyline points="550,551 564,551" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="541" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="555" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP18 24</text>
+<rect x="646" y="541" width="240" height="20" rx="4" fill="#ffcdd2" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="555" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">SPI0 SCK  -&gt; RA-02</text>
+<circle cx="540" cy="577" r="3.5" fill="#ffd54f"/>
+<polyline points="550,577 564,577" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="567" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="581" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GND 23</text>
+<rect x="646" y="567" width="240" height="20" rx="4" fill="#cfd8dc" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="581" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">Common GND</text>
+<circle cx="540" cy="603" r="3.5" fill="#ffd54f"/>
+<polyline points="550,603 564,603" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="593" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="607" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP17 22</text>
+<rect x="646" y="593" width="240" height="20" rx="4" fill="#ffcdd2" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="607" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">SPI0 CS   -&gt; RA-02 NSS</text>
+<circle cx="540" cy="629" r="3.5" fill="#ffd54f"/>
+<polyline points="550,629 564,629" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<rect x="564" y="619" width="76" height="20" rx="3" fill="#263238"/>
+<text x="602" y="633" text-anchor="middle" font-size="9.0" font-weight="bold" fill="#ffffff">GP16 21</text>
+<rect x="646" y="619" width="240" height="20" rx="4" fill="#ffcdd2" stroke="#78909c" stroke-width="1"/>
+<text x="656" y="633" text-anchor="start" font-size="9.8" font-weight="normal" fill="#263238">SPI0 MISO &lt;- RA-02</text>
+<text x="24" y="720" text-anchor="start" font-size="9.5" font-weight="normal" fill="#607d8b">GHATGUARD — Ramco Institute of Technology, Dept. of ECE | Guide: Dr. V. Krishna Meera</text>
+<text x="896" y="720" text-anchor="end" font-size="9.5" font-weight="normal" fill="#607d8b">Fig 4: RP2040 Pico H Pinout | hardware/diagrams/pico_h_pinmap.svg</text>
+</svg>

@@ -1,0 +1,3 @@
+algorithm,tp,fn_missed_conflict,fp_false_danger,tn,recall,false_danger_rate,silent_safe_on_loss
+GhatGuard_UncertaintyAware,269,0,310,421,1.0000,0.4241,0
+FixedThreshold_Baseline,33,236,145,586,0.1227,0.1984,119

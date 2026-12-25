@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="740" viewBox="0 0 920 740" font-family="DejaVu Sans, Arial, sans-serif">
+<title>GHATGUARD Uncertainty-Aware Collision Warning Flowchart</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#37474f"/>
+  </marker>
+  <marker id="arr-rf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#d84315"/>
+  </marker>
+</defs>
+<rect width="920" height="740" fill="#ffffff"/>
+<rect x="10" y="10" width="900" height="720" rx="8" fill="none" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="460.0" y="42" text-anchor="middle" font-size="16.5" font-weight="bold" fill="#0d47a1">GHATGUARD — Uncertainty-Aware Adaptive Collision Warning Flowchart</text>
+<rect x="220" y="74" width="280" height="44" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.8"/>
+<text x="360.0" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Read Sensors &amp; RX Peer Packet</text>
+<text x="360.0" y="111" text-anchor="middle" font-size="10.5" fill="#263238">GPS UART1, IMU I2C0, LoRa SPI0 (CRC16)</text>
+<polyline points="360,118 360,146" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="205" y="146" width="310" height="56" rx="6" fill="#fff8e1" stroke="#ef6c00" stroke-width="1.8"/>
+<text x="360.0" y="166" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Gate 1: Validity &amp; Freshness Check</text>
+<text x="360.0" y="183" text-anchor="middle" font-size="10.5" fill="#263238">Peer exists? Age &lt;= 3.0s? Ego/Peer GPS valid?</text>
+<text x="360.0" y="197" text-anchor="middle" font-size="10.5" fill="#263238">Both route projections valid?</text>
+<polyline points="515,174 665,174" fill="none" stroke="#ef6c00" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="585" y="166" text-anchor="middle" font-size="10" font-weight="bold" fill="#bf360c">NO</text>
+<rect x="665" y="144" width="215" height="62" rx="6" fill="#fff3e0" stroke="#e65100" stroke-width="1.8"/>
+<rect x="665" y="144" width="215" height="26" rx="6" fill="#ffe0b2" stroke="#e65100" stroke-width="1.5"/>
+<rect x="665" y="160" width="215" height="10" fill="#ffe0b2"/>
+<line x1="665" y1="170" x2="880" y2="170" stroke="#e65100" stroke-width="1.2"/>
+<text x="772.5" y="161" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">FAIL-SAFE: CAUTION</text>
+<text x="772.5" y="188" text-anchor="middle" font-size="10.5" fill="#263238">NEVER return SAFE on</text>
+<text x="772.5" y="202" text-anchor="middle" font-size="10.5" fill="#263238">missing/stale/invalid data!</text>
+<polyline points="360,202 360,232" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="376" y="222" text-anchor="start" font-size="10" font-weight="bold" fill="#2e7d32">YES</text>
+<rect x="190" y="232" width="340" height="72" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.8"/>
+<text x="360.0" y="252" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Gate 2: Compute Arrival-Time Intervals</text>
+<text x="360.0" y="269" text-anchor="middle" font-size="10.5" fill="#263238">r_i = sigma_pos + L/2 + W/2 + (age + delay) * v_i</text>
+<text x="360.0" y="283" text-anchor="middle" font-size="10.5" fill="#263238">v_min/max = v_i -/+ sigma_v  (IMU hard brake expands)</text>
+<text x="360.0" y="297" text-anchor="middle" font-size="10.5" fill="#263238">t_i,low = max(0, d_i - r_i) / v_max   |   t_i,high = (d_i + r_i) / v_min</text>
+<polyline points="360,304 360,334" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="205" y="334" width="310" height="56" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="360.0" y="354" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Gate 3 &amp; 4: Departed / Same-Dir Check</text>
+<text x="360.0" y="371" text-anchor="middle" font-size="10.5" fill="#263238">Past conflict zone OR not both approaching?</text>
+<text x="360.0" y="385" text-anchor="middle" font-size="10.5" fill="#263238">(and uncertainty &lt;= 15 m, packet fresh)</text>
+<polyline points="515,362 665,362" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="585" y="354" text-anchor="middle" font-size="10" font-weight="bold" fill="#2e7d32">YES</text>
+<rect x="665" y="334" width="215" height="56" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.8"/>
+<rect x="665" y="334" width="215" height="26" rx="6" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="665" y="350" width="215" height="10" fill="#c8e6c9"/>
+<line x1="665" y1="360" x2="880" y2="360" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="772.5" y="351" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">SAFE (Cleared)</text>
+<text x="772.5" y="378" text-anchor="middle" font-size="10.5" fill="#263238">No conflicting path</text>
+<text x="772.5" y="392" text-anchor="middle" font-size="10.5" fill="#263238">Rejects hairpin false alarms</text>
+<polyline points="360,390 360,420" fill="none" stroke="#37474f" stroke-width="1.8" marker-end="url(#arr)"/>
+<text x="376" y="410" text-anchor="start" font-size="10" font-weight="bold" fill="#455a64">NO</text>
+<rect x="190" y="420" width="340" height="66" rx="6" fill="#e1f5fe" stroke="#0277bd" stroke-width="1.8"/>
+<text x="360.0" y="440" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Gate 5: Interval Overlap &amp; Adaptive Stop</text>
+<text x="360.0" y="457" text-anchor="middle" font-size="10.5" fill="#263238">overlap = min(tA_hi, tB_hi) - max(tA_lo, tB_lo)</text>
+<text x="360.0" y="471" text-anchor="middle" font-size="10.5" fill="#263238">t_stop = t_react + v_ego/(2*a_brake) + delay</text>
+<polyline points="255,486 255,514 160,514 160,538" fill="none" stroke="#c62828" stroke-width="1.8" marker-end="url(#arr)"/>
+<polyline points="360,486 360,538" fill="none" stroke="#ef6c00" stroke-width="1.8" marker-end="url(#arr)"/>
+<polyline points="465,486 465,514 560,514 560,538" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="45" y="538" width="230" height="74" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.8"/>
+<rect x="45" y="538" width="230" height="26" rx="6" fill="#ffcdd2" stroke="#c62828" stroke-width="1.5"/>
+<rect x="45" y="554" width="230" height="10" fill="#ffcdd2"/>
+<line x1="45" y1="564" x2="275" y2="564" stroke="#c62828" stroke-width="1.2"/>
+<text x="160.0" y="555" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">DANGER</text>
+<text x="160.0" y="582" text-anchor="middle" font-size="10.5" fill="#263238">Intervals overlap in T_H</text>
+<text x="160.0" y="596" text-anchor="middle" font-size="10.5" fill="#263238">Red strobe + urgent beep</text>
+<text x="160.0" y="610" text-anchor="middle" font-size="10.5" fill="#263238">Auto-unmutes buzzer</text>
+<rect x="295" y="538" width="230" height="74" rx="6" fill="#fff8e1" stroke="#ef6c00" stroke-width="1.8"/>
+<rect x="295" y="538" width="230" height="26" rx="6" fill="#ffe082" stroke="#ef6c00" stroke-width="1.5"/>
+<rect x="295" y="554" width="230" height="10" fill="#ffe082"/>
+<line x1="295" y1="564" x2="525" y2="564" stroke="#ef6c00" stroke-width="1.2"/>
+<text x="410.0" y="555" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">CAUTION</text>
+<text x="410.0" y="582" text-anchor="middle" font-size="10.5" fill="#263238">Gap &lt;= 2.5s OR stale data</text>
+<text x="410.0" y="596" text-anchor="middle" font-size="10.5" fill="#263238">OR HDOP unc &gt; 15m OR hazard</text>
+<text x="410.0" y="610" text-anchor="middle" font-size="10.5" fill="#263238">Yellow LED + slow chirp</text>
+<rect x="545" y="538" width="230" height="74" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.8"/>
+<rect x="545" y="538" width="230" height="26" rx="6" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="545" y="554" width="230" height="10" fill="#c8e6c9"/>
+<line x1="545" y1="564" x2="775" y2="564" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="660.0" y="555" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">SAFE</text>
+<text x="660.0" y="582" text-anchor="middle" font-size="10.5" fill="#263238">No overlap, gap &gt; 2.5s</text>
+<text x="660.0" y="596" text-anchor="middle" font-size="10.5" fill="#263238">Fresh &amp; valid on both nodes</text>
+<text x="660.0" y="610" text-anchor="middle" font-size="10.5" fill="#263238">Green LED, silent buzzer</text>
+<polyline points="160,612 160,646 410,646" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<polyline points="410,612 410,646" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<polyline points="660,612 660,646 410,646" fill="none" stroke="#455a64" stroke-width="1.5"/>
+<polyline points="410,646 410,662" fill="none" stroke="#455a64" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="190" y="662" width="440" height="38" rx="6" fill="#eceff1" stroke="#37474f" stroke-width="1.8"/>
+<text x="410.0" y="682" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Hysteresis Hold (1.2 s) -&gt; OLED + LED + Buzzer + CSV Log</text>
+<text x="24" y="720" text-anchor="start" font-size="9.5" font-weight="normal" fill="#607d8b">GHATGUARD — Ramco Institute of Technology, Dept. of ECE | Guide: Dr. V. Krishna Meera</text>
+<text x="896" y="720" text-anchor="end" font-size="9.5" font-weight="normal" fill="#607d8b">Fig 5: Algorithm Flowchart | hardware/diagrams/algorithm_flowchart.svg</text>
+</svg>

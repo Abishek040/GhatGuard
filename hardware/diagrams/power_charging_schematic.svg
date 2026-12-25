@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" font-family="DejaVu Sans, Arial, sans-serif">
+<title>GHATGUARD Battery, TP4056 Charging &amp; 3.3V Regulator Circuit</title>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#37474f"/>
+  </marker>
+  <marker id="arr-rf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#d84315"/>
+  </marker>
+</defs>
+<rect width="1080" height="520" fill="#ffffff"/>
+<rect x="10" y="10" width="1060" height="500" rx="8" fill="none" stroke="#cfd8dc" stroke-width="1.5"/>
+<text x="540.0" y="42" text-anchor="middle" font-size="17" font-weight="bold" fill="#0d47a1">GHATGUARD — Battery, TP4056 Protected Charging &amp; 3.3 V Regulation</text>
+<text x="540.0" y="62" text-anchor="middle" font-size="11" font-weight="normal" fill="#455a64">Safe Single-Cell 3.7 V Li-ion/LiPo Power Architecture (Peak Current Budget ~275 mA, Rated &gt;= 600 mA)</text>
+<rect x="35" y="145" width="160" height="110" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.8"/>
+<rect x="35" y="145" width="160" height="26" rx="6" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="35" y="161" width="160" height="10" fill="#c8e6c9"/>
+<line x1="35" y1="171" x2="195" y2="171" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="115.0" y="162" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">3.7 V Li-ion / LiPo</text>
+<text x="115.0" y="189" text-anchor="middle" font-size="10.5" fill="#263238">Protected Cell</text>
+<text x="115.0" y="203" text-anchor="middle" font-size="10.5" fill="#263238">Nominal 3.7 V</text>
+<text x="115.0" y="217" text-anchor="middle" font-size="10.5" fill="#263238">(3.0–4.2 V range)</text>
+<text x="115.0" y="231" text-anchor="middle" font-size="10.5" fill="#263238">Capacity &gt;= 1500 mAh</text>
+<rect x="245" y="125" width="200" height="150" rx="6" fill="#fff8e1" stroke="#ef6c00" stroke-width="1.8"/>
+<rect x="245" y="125" width="200" height="26" rx="6" fill="#ffe082" stroke="#ef6c00" stroke-width="1.5"/>
+<rect x="245" y="141" width="200" height="10" fill="#ffe082"/>
+<line x1="245" y1="151" x2="445" y2="151" stroke="#ef6c00" stroke-width="1.2"/>
+<text x="345.0" y="142" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">TP4056 Module</text>
+<text x="345.0" y="169" text-anchor="middle" font-size="10.5" fill="#263238">with DW01A + FS8205A</text>
+<text x="345.0" y="183" text-anchor="middle" font-size="10.5" fill="#263238">USB-C / Micro 5V In</text>
+<text x="345.0" y="197" text-anchor="middle" font-size="10.5" fill="#263238">B+ / B- -&gt; Battery</text>
+<text x="345.0" y="211" text-anchor="middle" font-size="10.5" fill="#263238">OUT+ / OUT- -&gt; Load</text>
+<text x="345.0" y="225" text-anchor="middle" font-size="10.5" fill="#263238">1 A max (set Rprog</text>
+<text x="345.0" y="239" text-anchor="middle" font-size="10.5" fill="#263238">for &lt;= 0.5C if small)</text>
+<rect x="495" y="160" width="120" height="80" rx="6" fill="#eceff1" stroke="#37474f" stroke-width="1.8"/>
+<rect x="495" y="160" width="120" height="26" rx="6" fill="#cfd8dc" stroke="#37474f" stroke-width="1.5"/>
+<rect x="495" y="176" width="120" height="10" fill="#cfd8dc"/>
+<line x1="495" y1="186" x2="615" y2="186" stroke="#37474f" stroke-width="1.2"/>
+<text x="555.0" y="177" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">ON / OFF SW</text>
+<text x="555.0" y="204" text-anchor="middle" font-size="10.5" fill="#263238">SPDT / SPST</text>
+<text x="555.0" y="218" text-anchor="middle" font-size="10.5" fill="#263238">Rated &gt;= 1 A</text>
+<text x="555.0" y="232" text-anchor="middle" font-size="10.5" fill="#263238">Isolates load</text>
+<text x="555.0" y="246" text-anchor="middle" font-size="10.5" fill="#263238">while charging</text>
+<rect x="675" y="95" width="360" height="110" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.8"/>
+<rect x="675" y="95" width="360" height="26" rx="6" fill="#bbdefb" stroke="#1565c0" stroke-width="1.5"/>
+<rect x="675" y="111" width="360" height="10" fill="#bbdefb"/>
+<line x1="675" y1="121" x2="1035" y2="121" stroke="#1565c0" stroke-width="1.2"/>
+<text x="855.0" y="112" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Path 1: Pico H Power Input</text>
+<text x="855.0" y="139" text-anchor="middle" font-size="10.5" fill="#263238">Schottky Diode (1N5819 / SS14) -&gt; Pin 39 (VSYS)</text>
+<text x="855.0" y="153" text-anchor="middle" font-size="10.5" fill="#263238">VSYS accepts 1.8 V to 5.5 V safely</text>
+<text x="855.0" y="167" text-anchor="middle" font-size="10.5" fill="#263238">Pico onboard RT6150B powers RP2040 ONLY</text>
+<text x="855.0" y="181" text-anchor="middle" font-size="10.5" fill="#263238">USB-C/Micro safe while diode prevents backfeed!</text>
+<rect x="675" y="235" width="360" height="145" rx="6" fill="#ffebee" stroke="#c62828" stroke-width="1.8"/>
+<rect x="675" y="235" width="360" height="26" rx="6" fill="#ffcdd2" stroke="#c62828" stroke-width="1.5"/>
+<rect x="675" y="251" width="360" height="10" fill="#ffcdd2"/>
+<line x1="675" y1="261" x2="1035" y2="261" stroke="#c62828" stroke-width="1.2"/>
+<text x="855.0" y="252" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Path 2: External Ultra-LDO 3.3 V Rail</text>
+<text x="855.0" y="279" text-anchor="middle" font-size="10.5" fill="#263238">Recommended: AP2112K-3.3 / MIC5219-3.3 (600 mA)</text>
+<text x="855.0" y="293" text-anchor="middle" font-size="10.5" fill="#263238">  (Avoid AMS1117-3.3: dropout ~1.1 V &gt; Li-ion headroom!)</text>
+<text x="855.0" y="307" text-anchor="middle" font-size="10.5" fill="#263238">Cin = 10 uF ceramic  |  Cout = 100 uF + 100 nF</text>
+<text x="855.0" y="321" text-anchor="middle" font-size="10.5" fill="#263238">Powers: RA-02 (120 mA TX) + NEO-6M (67 mA) +</text>
+<text x="855.0" y="335" text-anchor="middle" font-size="10.5" fill="#263238">        OLED (20 mA) + MPU6050 (4 mA)</text>
+<text x="855.0" y="349" text-anchor="middle" font-size="10.5" fill="#263238">NEVER tie 3V3_EXT to Pico 3V3(OUT) Pin 36!</text>
+<rect x="675" y="400" width="360" height="62" rx="6" fill="#efebe9" stroke="#4e342e" stroke-width="1.8"/>
+<rect x="675" y="400" width="360" height="26" rx="6" fill="#d7ccc8" stroke="#4e342e" stroke-width="1.5"/>
+<rect x="675" y="416" width="360" height="10" fill="#d7ccc8"/>
+<line x1="675" y1="426" x2="1035" y2="426" stroke="#4e342e" stroke-width="1.2"/>
+<text x="855.0" y="417" text-anchor="middle" font-size="12" font-weight="bold" fill="#102027">Path 3: Active Buzzer Supply</text>
+<text x="855.0" y="444" text-anchor="middle" font-size="10.5" fill="#263238">VBAT_SW -&gt; Buzzer(+) | Buzzer(-) -&gt; NPN (2N2222) -&gt; GND</text>
+<text x="855.0" y="458" text-anchor="middle" font-size="10.5" fill="#263238">Keeps noisy switching current off clean 3.3 V RF rail</text>
+<polyline points="195,180 245,180" fill="none" stroke="#d84315" stroke-width="2.4"/>
+<text x="220" y="173" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#d84315">B+</text>
+<polyline points="195,225 245,225" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="220" y="218" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#263238">B-</text>
+<polyline points="445,185 495,185" fill="none" stroke="#d84315" stroke-width="2.4"/>
+<text x="470" y="178" text-anchor="middle" font-size="9" font-weight="bold" fill="#d84315">OUT+</text>
+<polyline points="445,235 470,235 470,445 675,445" fill="none" stroke="#263238" stroke-width="2.2"/>
+<text x="540" y="438" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#263238">COMMON GROUND (OUT- / GND)</text>
+<polyline points="615,185 645,185 645,145 675,145" fill="none" stroke="#d84315" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="645,185 645,300 675,300" fill="none" stroke="#d84315" stroke-width="2.4" marker-end="url(#arr)"/>
+<polyline points="645,300 645,425 675,425" fill="none" stroke="#d84315" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="35" y="315" width="580" height="145" rx="6" fill="#fff3e0" stroke="#ef6c00" stroke-width="1.5"/>
+<text x="325" y="340" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#e65100">CHARGING &amp; BATTERY SAFETY RULES</text>
+<text x="50" y="360" text-anchor="start" font-size="9.7" font-weight="normal" fill="#3e2723">1. Turn ON/OFF switch OFF while charging (TP4056 does NOT have true load-sharing).</text>
+<text x="50" y="375" text-anchor="start" font-size="9.7" font-weight="normal" fill="#3e2723">2. Verify battery polarity (+/-) BEFORE plugging into B+/B-. Reverse polarity destroys TP4056.</text>
+<text x="50" y="390" text-anchor="start" font-size="9.7" font-weight="normal" fill="#3e2723">3. Use ONLY protected Li-ion/LiPo cells with built-in PCM; never charge unattended on flammable surfaces.</text>
+<text x="50" y="405" text-anchor="start" font-size="9.7" font-weight="normal" fill="#3e2723">4. Why not AMS1117-3.3? At 3.7 V nominal battery, AMS1117 drops out (~1.1 V) giving only ~2.6 V!</text>
+<text x="50" y="420" text-anchor="start" font-size="9.7" font-weight="normal" fill="#3e2723">   Use an ultra-LDO (&lt;=0.3 V dropout) or buck-boost 3.3 V module rated &gt;= 500 mA.</text>
+<text x="50" y="435" text-anchor="start" font-size="9.7" font-weight="normal" fill="#3e2723">5. Check Peak Current Budget: Pico 45 mA + RA-02 120 mA + NEO-6M 67 mA + OLED 20 mA +</text>
+<text x="50" y="450" text-anchor="start" font-size="9.7" font-weight="normal" fill="#3e2723">   MPU6050 4 mA + Buzzer 30 mA + LED 10 mA ≈ 296 mA (600 mA+ regulator gives 2x headroom).</text>
+<text x="24" y="500" text-anchor="start" font-size="9.5" font-weight="normal" fill="#607d8b">GHATGUARD — Ramco Institute of Technology, Dept. of ECE | Guide: Dr. V. Krishna Meera</text>
+<text x="1056" y="500" text-anchor="end" font-size="9.5" font-weight="normal" fill="#607d8b">Fig 3: Power &amp; Charging Schematic | hardware/diagrams/power_charging_schematic.svg</text>
+</svg>

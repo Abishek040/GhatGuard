@@ -1,0 +1,29 @@
+# Build outputs
+build/
+build_*/
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+
+# External SDK (cloned locally, do not commit duplicate copies)
+third_party/pico-sdk/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated experiment / runtime logs (keep templates and sample summaries)
+logs/*.csv
+logs/*.log
+!logs/.gitkeep
+
+# Editor / OS metadata
+.vscode/
+.idea/
+.DS_Store
+*~
